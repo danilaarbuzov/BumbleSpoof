@@ -1,0 +1,10 @@
+Package: com.example.bumblespoof
+Name: Bumble Spoof
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Spoof iPhone 16 Pro + GPS drift + Unique IDs for Bumble
+Maintainer: YourName
+Author: YourName
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+
